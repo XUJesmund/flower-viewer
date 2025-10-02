@@ -1,0 +1,61 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f4ff;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  color: #8a2be2;
+}
+
+input {
+  padding: 12px;
+  width: 60%;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #8a2be2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6a1cb0;
+}
+
+.flower-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  padding: 15px;
+  max-width: 600px;
+}
+
+.flower-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.photographer {
+  font-size: 0.9em;
+  color: #777;
+  margin-top: 8px;
+}
